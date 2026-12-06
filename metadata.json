@@ -1,0 +1,6 @@
+{
+  "name": "ORANE | FINANCE DESK",
+  "description": "Smart Fee Collection & Financial Accounting Management System — A TallyPrime-Based Fee Collection and Financial Accounting Prototype for Orane International.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
